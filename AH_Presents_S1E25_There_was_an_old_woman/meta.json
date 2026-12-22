@@ -1,0 +1,20 @@
+{
+  "title": "S01E25 - There Was an Old Woman",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E25_There_was_an_old_woman.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E25_There_was_an_old_woman.srt",
+      "cues": 423,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-22T06:14:14Z"
+}
